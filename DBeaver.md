@@ -55,10 +55,6 @@ If you choose the `Add Artifact` in driver configuration, the DBeaver may ask yo
 
 
 
-Now you can use it as usually. 
+Now you can use it as usually do. 
 
 ![Driver Manager menu](DBeaver/9.png)
-
-
-
-Note: *In this version, the DBeaver can't see the tables, but it works and this behavior will be fixed in the next version.*
